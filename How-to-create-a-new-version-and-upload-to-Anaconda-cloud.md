@@ -18,6 +18,6 @@ These are the steps you should follow:
 
 2. Copy the version_and_release.sh and upload.sh scripts to the top of the repo. At the top of the repository, execute `./version_and_release.sh X.X.X` where "X.X.X" is the version number (and git tag) for the new release.
 
-3.Execute `anaconda whoami` to make sure you are the desired user logged in the the Anaconda Cloud account. For official Tax-Calculator releases, you should be the `ospc` user. Contact the Tax-Calculator team for this login info.
+3. Execute `anaconda whoami` to make sure you are the desired user logged in the the Anaconda Cloud account. For official Tax-Calculator releases, you should be the `ospc` user. Contact the Tax-Calculator team for this login info.
 
 4. Next execute `./upload.sh X.X.X` to upload the built packages to the ospc channel.
