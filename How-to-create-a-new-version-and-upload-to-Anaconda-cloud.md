@@ -21,3 +21,5 @@ These are the steps you should follow:
 3. Execute `anaconda whoami` to make sure you are the desired user logged in the the Anaconda Cloud account. For official Tax-Calculator releases, you should be the `ospc` user. Contact the Tax-Calculator team for this login info.
 
 4. Next execute `./upload.sh X.X.X` to upload the built packages to the ospc channel.
+
+Done! Now anyone can install the latest `taxcalc` version with `pip install taxcalc` or `conda install taxcalc` and get the new version on their local machine!
