@@ -12,10 +12,12 @@ The next task is to upload the built conda packages to Anaconda Cloud. This is a
 
 With these two scripts, you can create a new version of `taxcalc` and release it for easy public use.
 
-Make sure you set an environment variable "TAXCALC_PACKAGE_DIR" for where you want to keep the temporary packages before uploading
+These are the steps you should follow:
 
-At the top of the repo direcotry, execute `./version_and_release.sh X.X.X` where "X.X.X" is the version number (and git tag) for the new release
+1. Make sure you set an environment variable "TAXCALC_PACKAGE_DIR" for where you want to keep the temporary packages before uploading
 
-Execute `anaconda whoami` to make sure you are the desired user logged in the your Anaconda Cloud account
+2. Copy the version_and_release.sh and upload.sh scripts to the top of the repo. At the top of the repository, execute `./version_and_release.sh X.X.X` where "X.X.X" is the version number (and git tag) for the new release.
 
-Next execute `./upload.sh X.X.X` to upload the built packages to the ospc channel.
+3.Execute `anaconda whoami` to make sure you are the desired user logged in the the Anaconda Cloud account. For official Tax-Calculator releases, you should be the `ospc` user. Contact the Tax-Calculator team for this login info.
+
+4. Next execute `./upload.sh X.X.X` to upload the built packages to the ospc channel.
