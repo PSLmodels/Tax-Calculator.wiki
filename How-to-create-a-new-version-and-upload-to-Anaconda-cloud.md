@@ -4,9 +4,9 @@ In Python, there are a couple of ways to release a unit of Python software (call
 
 More recently, other solutions have been created to handle the fact that many Python packages have a binary dependency. In this case, many times the Python software is distributed as a *conda package*. With conda packages, instead of just distributing source code, as is done with most packages on pyPI, one creates and then distributes packages with compiled code.
 
-The purpose of this wiki page is to document how one can version and release the taxcalc software. The purpose is to provide information for the developer who may be called upon to do this task in the future.
+The purpose of this wiki page is to document how one can version and release the taxcalc software. These page will provide information for the developer who may be called upon to do this task in the future.
 
-The first task is to version the software and build new conda packages. That is accomplished via the `version_and_release.sh` script. Actually this script will upload the new distribution to pyPI.
+The first task is to version the software and build new conda packages. That is accomplished via the `version_and_release.sh` script. Actually this script will, in addition to creating a new version, it will upload the new distribution to pyPI.
 
 The next task is to upload the built conda packages to Anaconda Cloud. This is accomplished with the `upload.sh` script.
 
