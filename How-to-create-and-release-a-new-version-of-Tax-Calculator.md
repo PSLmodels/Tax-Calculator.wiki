@@ -12,14 +12,4 @@ The next task is to upload the built conda packages to Anaconda Cloud. This is a
 
 With these two scripts, you can create a new version of `taxcalc` and release it for easy public use.
 
-These are the steps you should follow:
-
-1. Make sure you set an environment variable "TAXCALC_PACKAGE_DIR" for where you want to keep the temporary packages before uploading
-
-2. Copy the version_and_release.sh and upload.sh scripts to the top of the repo. At the top of the repository, execute `./version_and_release.sh X.X.X` where "X.X.X" is the version number (and git tag) for the new release.
-
-3. Execute `anaconda whoami` to make sure you are the desired user logged in the the Anaconda Cloud account. For official Tax-Calculator releases, you should be the `ospc` user. Contact the Tax-Calculator team for this login info.
-
-4. Next execute `./upload.sh X.X.X` to upload the built packages to the ospc channel.
-
-Done! Now anyone can install the latest `taxcalc` version with `pip install taxcalc` or `conda install taxcalc` and get the new version on their local machine!
+OG-USA, Tax-Calculator, and B-Tax are each built by [policybrain-builder](https://github.com/open-source-economics/policybrain-builder), which is a single bash script to run `conda build` for each of the packages and, optionally, upload packages to [anaconda.org](http://anaconda.org)
