@@ -1,5 +1,5 @@
 
-** MUCH OF THIS WIKI ENTRY IS OBSOLETE AND NEEDS TO BE DELETED OR EDITED **
+**MUCH OF THIS WIKI ENTRY IS OBSOLETE AND NEEDS TO BE DELETED OR EDITED**
 
 A common practice for a software project is to have *releases*, which are a nice way to identify a "snapshot" of the software project at a moment in time. A software *release* can then be distributed to interested parties. In the case of numerical/mathematical software, it's important for reproducibility to have releases so that others can know exactly what version of a piece of software was used for a given calculation. The `taxcalc` package supports this idiom and regularly releases `taxcalc` with an increasing version number.
 
